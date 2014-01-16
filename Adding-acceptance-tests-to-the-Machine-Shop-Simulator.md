@@ -1,0 +1,1 @@
+The simulator came with essentially no tests, and I've learned the hard way that it's just Not A Good Idea to refactor without good test support, so I wanted to add at least some acceptance tests to the project before we start. These were added in commit 562ee141c7be2eb6b4c1402e154bfaf80f51ed17 
