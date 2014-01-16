@@ -2,6 +2,6 @@ The simulator came with essentially no tests, and I've learned the hard way that
 
 Because the Machine Shop code was all built about reading from standard input and writing to standard output, the bulk of these acceptance tests take the form of a test input file such as [OneMachineFiveTasks.input](https://github.com/NicMcPhee/Machine-shop-simulator/blob/562ee141c7be2eb6b4c1402e154bfaf80f51ed17/acceptanceTests/Machine_shop_test_files/OneMachineFiveTasks.input) (to read from) and an expected output file such as [OneMachineFiveTasks.output](https://github.com/NicMcPhee/Machine-shop-simulator/blob/562ee141c7be2eb6b4c1402e154bfaf80f51ed17/acceptanceTests/Machine_shop_test_files/OneMachineFiveTasks.output) (to compare against the actual output).
 
-The class `[applications.FileIoTests](https://github.com/NicMcPhee/Machine-shop-simulator/blob/562ee141c7be2eb6b4c1402e154bfaf80f51ed17/acceptanceTests/applications/FileIoTests.java)` then runs all these.
+The class [`applications.FileIoTests`](https://github.com/NicMcPhee/Machine-shop-simulator/blob/562ee141c7be2eb6b4c1402e154bfaf80f51ed17/acceptanceTests/applications/FileIoTests.java) then runs all these.
 
 As an aside, I wrote these acceptance tests several years ago, and did the whole thing in Java. If I were doing this from scratch now I would seriously consider using a tool like Cucumber or Aruba to generate these tests instead.
