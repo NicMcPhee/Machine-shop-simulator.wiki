@@ -6,4 +6,4 @@ _Feel free to replace "Refactoring 0" with a more useful name like "Eliminate th
 
 ### Issue/bad smell being addressed
 
-Include a reference here to the issue; Github will auto-link things like #25 to simplify that.
+Include a reference here to the issue; Github will auto-link things like [lskdfj](#25) to simplify that.
