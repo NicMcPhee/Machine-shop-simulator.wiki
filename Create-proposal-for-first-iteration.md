@@ -21,3 +21,7 @@ Use that page to provide a prioritized list of a few issues/refactorings you're 
 ### Proposal due date
 
 I meant to have this proposal due today (Fri, 17 Jan), but didn't get it posted in time for that. Given that we have Monday off, let's say this is due Tuesday (20 Jan) at 10pm, but I would encourage you to get it done over the weekend if it makes sense for your group to do that.
+
+### Now refactor!
+
+Now that you have a plan, get going! You have two weeks to try to see how much you can clean up in this steaming pile of ickyness. We'll use at least part of Thursday (22 Jan) with groups showing what they've done so far and asking/answering questions.
