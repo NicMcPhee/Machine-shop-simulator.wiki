@@ -1,4 +1,4 @@
-The original `MachineShopSimulator` class has four inner classes (`Task`, `Job`, `Machine`, and `EventList`) that really shouldn't be inner classes, e.g.:
+The original `MachineShopSimulator` class has four inner classes (`Task`, `Job`, `Machine`, and `EventList`) that really shouldn't be inner classes, e.g. the class `Task` below:
 
 ```Java
 public class MachineShopSimulator {
@@ -16,6 +16,7 @@ public class MachineShopSimulator {
             time = theTime;
         }
     }
+...
 ```
 In [this pull request](https://github.com/NicMcPhee/Machine-shop-simulator/pull/36) I extracted these four classes into their own files. 
 
